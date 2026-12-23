@@ -1,0 +1,12 @@
+database/*.sql
+!database/demo.sql
+app/local.php
+.env*
+*.log
+.vscode/
+.idea/
+assets/images/
+assets/Diagrams/
+assets/uploads/*
+.DS_Store
+Thumbs.db
